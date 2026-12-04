@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animasi Explainer"
+  short_description: "Rancang dan hasilkan video explainer animasi berasaskan raster."
+  default_prompt: "Gunakan $animasi-explainer untuk merancang atau menghasilkan video explainer animasi."
